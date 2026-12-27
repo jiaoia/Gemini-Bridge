@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*
+!logs/.gitkeep
+secrets/*
+!secrets/README.md
+
+# Local configuration and runtime artifacts
+config.local.json
+.env
+.env.*
+!.env.example
+backups/
+build/
+dist/
+*.egg-info/
+*.pid

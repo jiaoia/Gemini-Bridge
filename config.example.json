@@ -1,0 +1,44 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8791,
+    "access_token_file": "secrets/local-token",
+    "max_request_bytes": 16777216
+  },
+  "upstream": {
+    "base_url": "https://generativelanguage.googleapis.com",
+    "api_version": "v1beta",
+    "api_key_file": "secrets/gemini-key",
+    "proxy_url": null,
+    "models": [
+      "gemini-3.5-flash-lite"
+    ]
+  },
+  "limits": {
+    "max_concurrent_generation": 1,
+    "max_queued": 1,
+    "queue_wait_seconds": 3.0,
+    "connect_header_timeout_seconds": 12.0,
+    "first_body_budget_seconds": 35.0,
+    "body_idle_timeout_seconds": 60.0,
+    "request_total_timeout_seconds": 240.0,
+    "auto_retry_503": 0,
+    "retry_backoff_min_seconds": 1.0,
+    "retry_backoff_max_seconds": 3.0,
+    "heartbeat_interval_seconds": 10.0
+  },
+  "logging": {
+    "file": "logs/bridge.jsonl",
+    "max_bytes": 1048576,
+    "backup_count": 5
+  },
+  "performance": {
+    "keepalive_seconds": null
+  },
+  "roleplay": {
+    "immersive": false,
+    "length_strategy": "user_tail_v1",
+    "output_budget_tokens": null,
+    "history_cleanup": "off"
+  }
+}
